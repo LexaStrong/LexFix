@@ -26,8 +26,8 @@ export default function HomePage() {
   const recentBookings = bookings.slice(0, 2);
 
   const notifications = [
-    { id: 1, title: '⚡ Rapid Emergency Team Online', text: 'Accra dispatch units are active in East Legon, Osu & Spintex.', time: '2m ago' },
-    { id: 2, title: '🎁 Referral Bonus Available', text: 'Share your code AMA-FIX-GH & earn GHS 15 on every repair.', time: '1h ago' }
+    { id: 1, title: '⚡ Rapid Emergency Team Online', text: 'Dispatch units are active across all central zones.', time: '2m ago' },
+    { id: 2, title: '🎁 Referral Bonus Available', text: 'Share your code AMA-LEX-24 & earn GHS 15 on every repair.', time: '1h ago' }
   ];
 
   return (
@@ -65,7 +65,7 @@ export default function HomePage() {
         {showNotifications && (
           <div className="card animate-fade-in" style={{ marginBottom: '16px', padding: '14px', border: '1.5px solid var(--primary)', background: 'var(--primary-lighter)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-              <span style={{ fontWeight: '700', fontSize: '13px' }}>🔔 Accra Live Updates</span>
+              <span style={{ fontWeight: '700', fontSize: '13px' }}>🔔 Live Updates</span>
               <button className="btn btn-ghost btn-sm" onClick={() => setShowNotifications(false)} style={{ padding: '0', fontSize: '12px' }}>✕</button>
             </div>
             {notifications.map(n => (
@@ -83,7 +83,7 @@ export default function HomePage() {
           <span className="search-bar-icon"><IconSearch size={18} /></span>
           <input
             type="text"
-            placeholder={t.searchPlaceholder || "What service do you need in Ghana?"}
+            placeholder={t.searchPlaceholder || "What service do you need?"}
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
@@ -118,7 +118,7 @@ export default function HomePage() {
           <span className="hero-banner-label">{t.popular || 'Popular'}</span>
           <h2 className="hero-banner-title">{t.hireBannerTitle || 'Hire a Service Man'}</h2>
           <p className="hero-banner-subtitle">
-            {t.hireBannerSubtitle || 'Need help with wiring, repairs or installations in Accra?'}
+            {t.hireBannerSubtitle || 'Need help with wiring, repairs or installations?'}
           </p>
           <div style={{ display: 'flex', gap: '8px' }}>
             <Link href="/categories" className="hero-banner-cta" id="hero-book-now">
@@ -142,7 +142,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="hero-banner-image">
-            <div style={{ fontSize: '110px', opacity: '0.35', position: 'absolute', right: '0', bottom: '-20px' }}>🇬🇭</div>
+            <div style={{ fontSize: '110px', opacity: '0.35', position: 'absolute', right: '0', bottom: '-20px' }}>⚡</div>
           </div>
         </div>
 
@@ -154,7 +154,7 @@ export default function HomePage() {
               <span className="emergency-banner-title">{t.emergencyTitle || 'Emergency Repair'} (24/7)</span>
             </div>
             <p className="emergency-banner-subtitle">
-              {t.emergencySubtitle || 'Burst pipe? Power failure? Rapid dispatch in 20 mins across Accra'}
+              {t.emergencySubtitle || 'Burst pipe? Power failure? Rapid dispatch in 20 mins'}
             </p>
             <span className="emergency-banner-arrow">→</span>
           </div>
@@ -174,7 +174,7 @@ export default function HomePage() {
 
           <Link href="/subscriptions" className="card" style={{ padding: '12px 6px', textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px' }}>
             <span style={{ fontSize: '20px' }}>🛡️</span>
-            <span style={{ fontSize: '11px', fontWeight: '700' }}>FixAm Care</span>
+            <span style={{ fontSize: '11px', fontWeight: '700' }}>LexFix Care</span>
           </Link>
 
           <Link href="/referral" className="card" style={{ padding: '12px 6px', textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px' }}>
@@ -183,14 +183,14 @@ export default function HomePage() {
           </Link>
         </div>
 
-        {/* Popular Services */}
+        {/* Popular Services Grid */}
         <div style={{ marginBottom: '24px' }}>
           <div className="section-header">
             <h3 className="section-title">{t.popularServices || 'Popular Services'}</h3>
             <Link href="/categories" className="section-action">{t.seeAll || 'See All'}</Link>
           </div>
           <div className="popular-grid stagger-children">
-            {categories.slice(0, 8).map((cat) => (
+            {categories.map((cat) => (
               <Link
                 key={cat.id}
                 href={`/services/${cat.id}`}
@@ -203,34 +203,6 @@ export default function HomePage() {
                   {cat.emoji}
                 </div>
                 <span className="popular-item-name">{cat.name}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-
-        {/* Ghana-specific Services */}
-        <div style={{ marginBottom: '24px' }}>
-          <div className="section-header">
-            <h3 className="section-title">{t.ghanaServices || '🇬🇭 Ghana Specialized Services'}</h3>
-            <Link href="/categories" className="section-action">{t.seeAll || 'More'}</Link>
-          </div>
-          <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', paddingBottom: '6px' }}>
-            {[
-              { emoji: '💧', name: 'Water Tank Repair', id: 'plumbing' },
-              { emoji: '☀️', name: 'Inverter & Solar', id: 'electrical' },
-              { emoji: '⚙️', name: 'Generator Service', id: 'electrical' },
-              { emoji: '📹', name: 'CCTV Setup', id: 'general' },
-              { emoji: '📺', name: 'DSTV Installation', id: 'general' },
-              { emoji: '⛽', name: 'Borehole & Pump', id: 'plumbing' },
-            ].map((item) => (
-              <Link
-                key={item.name}
-                href={`/services/${item.id}`}
-                className="chip"
-                style={{ background: 'var(--primary-lighter)', whiteSpace: 'nowrap' }}
-              >
-                <span>{item.emoji}</span>
-                {item.name}
               </Link>
             ))}
           </div>
@@ -277,7 +249,7 @@ export default function HomePage() {
         <div className="card" style={{ background: 'var(--bg-secondary)', padding: '16px', marginBottom: '20px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <div>
             <div style={{ fontFamily: 'var(--font-heading)', fontWeight: '700', fontSize: '14px' }}>
-              🏢 FixAm Operations HQ
+              🏢 LexFix Operations HQ
             </div>
             <div style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>
               Oversee artisan vettings, dispatches & revenues

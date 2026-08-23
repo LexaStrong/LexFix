@@ -41,8 +41,6 @@ export default function CategoriesPage() {
             </Link>
           ))}
         </div>
-
-        </div>
       </div>
 
       <BottomNav />

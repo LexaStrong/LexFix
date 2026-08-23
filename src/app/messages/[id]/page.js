@@ -121,7 +121,7 @@ export default function ChatDetailPage() {
       <div style={{ flex: 1, overflowY: 'auto', padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
         <div style={{ textAlign: 'center', margin: '8px 0' }}>
           <span style={{ fontSize: '11px', background: 'var(--bg-secondary)', padding: '4px 12px', borderRadius: '100px', color: 'var(--text-tertiary)' }}>
-            Messages are end-to-end secured by FixAm Guarantee
+            Messages are end-to-end secured by LexFix Guarantee
           </span>
         </div>
 
@@ -147,7 +147,7 @@ export default function ChatDetailPage() {
                 </div>
                 <div style={{ fontSize: '14px', fontWeight: '600', marginBottom: '4px' }}>{msg.title}</div>
                 <p style={{ fontSize: '12px', color: 'var(--text-secondary)', marginBottom: '12px' }}>
-                  Includes inspection, labor, standard plumbing parts & 30-day FixAm warranty.
+                  Includes inspection, labor, standard plumbing parts & 30-day LexFix warranty.
                 </p>
                 <div style={{ display: 'flex', gap: '8px' }}>
                   <Link

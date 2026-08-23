@@ -22,7 +22,7 @@ export default function RolePage() {
   return (
     <div className="role-page animate-fade-in">
       <h1 className="role-title">Choose Your Role</h1>
-      <p className="role-subtitle">How would you like to use FixAm?</p>
+      <p className="role-subtitle">How would you like to use LexFix?</p>
 
       <div className="role-cards">
         <div

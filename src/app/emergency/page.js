@@ -46,7 +46,7 @@ export default function EmergencyPage() {
             style={{ fontSize: '18px', padding: '18px 40px' }}
             id="emergency-call"
           >
-            📞 Call Emergency: 0800-FIXAM
+            📞 Call Emergency: 0800-LEXFIX
           </button>
         </div>
 

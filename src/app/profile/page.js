@@ -84,7 +84,7 @@ export default function ProfilePage() {
         <Link href="/subscriptions" className="card" style={{ display: 'flex', alignItems: 'center', gap: '14px', padding: '14px 16px' }}>
           <span style={{ fontSize: '22px' }}>🛡️</span>
           <div style={{ flex: 1 }}>
-            <div style={{ fontWeight: '700', fontSize: '14px' }}>FixAm Care Subscriptions</div>
+            <div style={{ fontWeight: '700', fontSize: '14px' }}>LexFix Care Subscriptions</div>
             <div style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>AC, Generator, Solar routine maintenance</div>
           </div>
           <span>›</span>
@@ -94,7 +94,7 @@ export default function ProfilePage() {
           <span style={{ fontSize: '22px' }}>🎁</span>
           <div style={{ flex: 1 }}>
             <div style={{ fontWeight: '700', fontSize: '14px' }}>Refer Friends & Earn GHS 15</div>
-            <div style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>Your code: AMA-FIX-GH</div>
+            <div style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>Your code: AMA-LEX-24</div>
           </div>
           <span>›</span>
         </Link>
@@ -102,7 +102,7 @@ export default function ProfilePage() {
         <Link href="/admin" className="card" style={{ display: 'flex', alignItems: 'center', gap: '14px', padding: '14px 16px', background: 'var(--primary-lighter)', border: '1px solid var(--primary)' }}>
           <span style={{ fontSize: '22px' }}>🏢</span>
           <div style={{ flex: 1 }}>
-            <div style={{ fontWeight: '700', fontSize: '14px' }}>FixAm Operations HQ Portal</div>
+            <div style={{ fontWeight: '700', fontSize: '14px' }}>LexFix Operations HQ Portal</div>
             <div style={{ fontSize: '12px', color: 'var(--primary-dark)' }}>Live dispatches, artisan vettings & revenue</div>
           </div>
           <span>›</span>

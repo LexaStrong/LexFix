@@ -35,12 +35,12 @@ export default function MessagesPage() {
     },
     {
       id: 'support',
-      name: 'FixAm Ghana Support Team',
-      trade: '24/7 Accra Dispatcher',
+      name: 'LexFix Support Team',
+      trade: '24/7 Dispatcher',
       lastMessage: 'How is your experience with our emergency repair artisan?',
       time: '2 days ago',
       unread: 0,
-      avatar: '🇬🇭',
+      avatar: '🛡️',
       online: true,
       verified: true
     },

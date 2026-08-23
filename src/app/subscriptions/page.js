@@ -10,7 +10,7 @@ import { IconShieldCheck, IconRepeat, IconCheckCircle } from '@/components/ui/Ic
 const plans = [
   {
     id: 'ac-care',
-    title: 'FixAm AC Care Plan',
+    title: 'LexFix AC Care Plan',
     emoji: '❄️',
     frequency: 'Every 3 Months',
     price: 180,
@@ -73,7 +73,7 @@ export default function SubscriptionsPage() {
       }
     ]);
     addToast({
-      title: 'FixAm Care Plan Activated!',
+      title: 'LexFix Care Plan Activated!',
       message: `Your ${plan.title} routine maintenance is now scheduled.`,
       type: 'success'
     });
@@ -84,7 +84,7 @@ export default function SubscriptionsPage() {
     <div className="page" style={{ paddingBottom: '90px' }}>
       <div className="page-header">
         <button className="page-header-back" onClick={() => router.back()}>←</button>
-        <h1 className="page-header-title">FixAm Care Subscriptions</h1>
+        <h1 className="page-header-title">LexFix Care Subscriptions</h1>
         <div style={{ width: '40px' }}></div>
       </div>
 

@@ -95,7 +95,7 @@ function PaymentContent() {
           marginBottom: '20px'
         }}>
           <IconShieldCheck size={18} color="var(--success)" />
-          <span>FixAm Escrow Guarantee: Artisan is paid only after you approve the job</span>
+          <span>LexFix Escrow Guarantee: Artisan is paid only after you approve the job</span>
         </div>
 
         {/* Order Summary */}
@@ -108,7 +108,7 @@ function PaymentContent() {
             <span className="booking-summary-value">GHS {basePrice}</span>
           </div>
           <div className="booking-summary-row">
-            <span className="booking-summary-label">FixAm Insurance & Guarantee Fee</span>
+            <span className="booking-summary-label">LexFix Insurance & Guarantee Fee</span>
             <span className="booking-summary-value">GHS {serviceCharge}</span>
           </div>
           <div className="booking-summary-row">
@@ -208,7 +208,7 @@ function PaymentContent() {
               {network} MoMo Prompt
             </h3>
             <p style={{ fontSize: '13px', color: 'var(--text-secondary)', marginBottom: '16px', lineHeight: '1.4' }}>
-              Authorize payment of <strong>GHS {total}</strong> to <strong>FixAm Ghana Escrow</strong> on phone <strong>+233 {momoPhone}</strong>.
+              Authorize payment of <strong>GHS {total}</strong> to <strong>LexFix Escrow</strong> on phone <strong>+233 {momoPhone}</strong>.
             </p>
             <div style={{
               background: '#000',

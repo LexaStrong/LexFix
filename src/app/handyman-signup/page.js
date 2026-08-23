@@ -26,12 +26,12 @@ export default function HandymanSignupPage() {
   return (
     <div className="auth-page animate-fade-in">
       <div className="auth-logo">
-        <span className="auth-logo-text">FixAm</span>
+        <span className="auth-logo-text">LexFix</span>
         <span className="auth-logo-icon">🔧</span>
       </div>
 
       <h1 className="auth-title">Create Handyman Account</h1>
-      <p className="auth-subtitle">Sign up to start working</p>
+      <p className="auth-subtitle">Sign up to start working with LexFix</p>
 
       <form className="auth-form" onSubmit={handleSubmit}>
         <div className="input-group">

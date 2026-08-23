@@ -58,7 +58,7 @@ export default function AdminPage() {
     setArtisansList(prev => prev.filter(a => a.id !== id));
     addToast({
       title: 'Artisan Approved & Verified!',
-      message: `${name} has been granted Tier 2 Verified status on FixAm.`,
+      message: `${name} has been granted Tier 2 Verified status on LexFix.`,
       type: 'success'
     });
   };
@@ -76,7 +76,7 @@ export default function AdminPage() {
     <div className="page" style={{ paddingBottom: '90px' }}>
       <div className="page-header">
         <button className="page-header-back" onClick={() => router.back()}>←</button>
-        <h1 className="page-header-title">FixAm Operations HQ</h1>
+        <h1 className="page-header-title">LexFix Operations HQ</h1>
         <span style={{ fontSize: '11px', background: '#10B98120', color: '#10B981', padding: '3px 8px', borderRadius: '100px', fontWeight: '700' }}>
           LIVE OPS
         </span>
@@ -130,7 +130,7 @@ export default function AdminPage() {
                 <div style={{ fontFamily: 'var(--font-heading)', fontSize: '22px', fontWeight: '800', color: '#10B981', marginTop: '4px' }}>
                   0.4%
                 </div>
-                <div style={{ fontSize: '11px', color: 'var(--text-secondary)', marginTop: '2px' }}>FixAm Guarantee Active</div>
+                <div style={{ fontSize: '11px', color: 'var(--text-secondary)', marginTop: '2px' }}>LexFix Guarantee Active</div>
               </div>
             </div>
 

@@ -18,14 +18,14 @@ export default function SignInPage() {
   const handleSendOtp = (e) => {
     e.preventDefault();
     if (!phone) {
-      addToast({ title: 'Enter Phone Number', message: 'Please provide your Ghana phone number.', type: 'warning' });
+      addToast({ title: 'Enter Phone Number', message: 'Please provide your mobile number.', type: 'warning' });
       return;
     }
     setOtpStep(true);
     setOtpCode('5821'); // Auto-fill realistic simulation
     addToast({
       title: 'SMS OTP Code Dispatched 📱',
-      message: 'FixAm verification code sent to +233 ' + phone + ' (Code: 5821)',
+      message: 'LexFix verification code sent to +233 ' + phone + ' (Code: 5821)',
       type: 'info'
     });
   };
@@ -36,7 +36,7 @@ export default function SignInPage() {
       addToast({ title: 'Invalid Code', message: 'Enter the 4-digit SMS OTP code.', type: 'warning' });
       return;
     }
-    addToast({ title: 'Authenticated Successfully!', message: 'Akwaaba! Welcome back to FixAm.', type: 'success' });
+    addToast({ title: 'Authenticated Successfully!', message: 'Welcome back to LexFix.', type: 'success' });
     router.push('/home');
   };
 
@@ -49,12 +49,12 @@ export default function SignInPage() {
   return (
     <div className="auth-page animate-fade-in">
       <div className="auth-logo">
-        <span className="auth-logo-text">FixAm</span>
+        <span className="auth-logo-text">LexFix</span>
         <span className="auth-logo-icon">⚡</span>
       </div>
 
-      <h1 className="auth-title">Akwaaba! Welcome Back</h1>
-      <p className="auth-subtitle">Sign in to book certified artisans across Ghana</p>
+      <h1 className="auth-title">Welcome Back</h1>
+      <p className="auth-subtitle">Sign in to book certified artisans and emergency repairs</p>
 
       {/* Auth Mode Toggle */}
       <div className="tabs" style={{ marginBottom: '20px' }}>
@@ -62,7 +62,7 @@ export default function SignInPage() {
           className={`tab ${authMode === 'phone' ? 'active' : ''}`}
           onClick={() => { setAuthMode('phone'); setOtpStep(false); }}
         >
-          📱 Ghana Phone / OTP
+          📱 Mobile Number / OTP
         </button>
         <button
           className={`tab ${authMode === 'email' ? 'active' : ''}`}
@@ -76,7 +76,7 @@ export default function SignInPage() {
         !otpStep ? (
           <form className="auth-form" onSubmit={handleSendOtp}>
             <div className="input-group">
-              <label className="input-label">Ghana Mobile Number</label>
+              <label className="input-label">Mobile Number</label>
               <div style={{ display: 'flex', gap: '8px' }}>
                 <span style={{
                   padding: '14px 12px',
@@ -150,7 +150,7 @@ export default function SignInPage() {
             <input
               type="email"
               className="input-field"
-              placeholder="e.g. ama@fixam.com.gh"
+              placeholder="e.g. ama@lexfix.app"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required

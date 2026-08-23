@@ -83,14 +83,14 @@ function ServiceDetailContent() {
         <div className="service-detail-section">
           <h3 className="service-detail-section-title">Service Details</h3>
           <p className="service-detail-desc">
-            {service.description}. Certified trade-tested technicians arrive fully equipped with tools and standard replacement fixtures. Includes our 30-day FixAm guarantee.
+            {service.description}. Certified trade-tested technicians arrive fully equipped with tools and standard replacement fixtures. Includes our 30-day LexFix guarantee.
           </p>
         </div>
 
         {/* Before & After Community Showcase */}
         {featuredProvider?.portfolio?.length > 0 && (
           <div className="service-detail-section">
-            <h3 className="service-detail-section-title">📸 Verified Job Portfolio (Accra)</h3>
+            <h3 className="service-detail-section-title">📸 Verified Job Portfolio</h3>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
               {featuredProvider.portfolio.map((item, idx) => (
                 <div key={idx} className="card" style={{ padding: '14px', background: 'var(--bg-secondary)' }}>
@@ -124,7 +124,7 @@ function ServiceDetailContent() {
           </div>
           <div className="how-it-works-step">
             <div className="how-it-works-num">3</div>
-            <div className="how-it-works-text">Repair completed & tested with 30-day FixAm guarantee</div>
+            <div className="how-it-works-text">Repair completed & tested with 30-day LexFix guarantee</div>
           </div>
         </div>
 
@@ -137,7 +137,7 @@ function ServiceDetailContent() {
               <span className="booking-summary-value">GHS {service.price}</span>
             </div>
             <div className="booking-summary-row">
-              <span className="booking-summary-label">FixAm Insurance / Escrow Protection</span>
+              <span className="booking-summary-label">LexFix Insurance / Escrow Protection</span>
               <span className="booking-summary-value">GHS 10</span>
             </div>
             <div className="booking-summary-row">

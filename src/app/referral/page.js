@@ -13,19 +13,19 @@ export default function ReferralPage() {
   const { addToast } = useToast();
   const [copied, setCopied] = useState(false);
 
-  const referralCode = user?.referralCode || 'AMA-FIX-GH';
-  const referralLink = `https://fixam.com.gh/r/${referralCode}`;
+  const referralCode = user?.referralCode || 'AMA-LEX-24';
+  const referralLink = `https://lexfix.app/r/${referralCode}`;
 
   const handleCopy = () => {
     navigator.clipboard?.writeText(referralLink);
     setCopied(true);
-    addToast({ title: 'Link Copied!', message: 'Share with friends & neighbors in Accra.', type: 'success' });
+    addToast({ title: 'Link Copied!', message: 'Share with friends & neighbors.', type: 'success' });
     setTimeout(() => setCopied(false), 2500);
   };
 
   const handleWhatsAppShare = () => {
     const text = encodeURIComponent(
-      `Hey! Use my FixAm link to get GHS 15 OFF your first certified handyman repair or emergency fix in Accra:\n${referralLink}`
+      `Hey! Use my LexFix link to get GHS 15 OFF your first certified handyman repair or emergency fix:\n${referralLink}`
     );
     window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
   };
@@ -46,7 +46,7 @@ export default function ReferralPage() {
             Give GHS 15, Get GHS 15
           </h2>
           <p style={{ fontSize: '13px', opacity: 0.9, maxWidth: '280px', margin: '0 auto', lineHeight: '1.5' }}>
-            When your neighbor or friend books their first plumbing, electrical, or AC repair on FixAm.
+            When your neighbor or friend books their first repair on LexFix.
           </p>
         </div>
 
@@ -136,7 +136,7 @@ export default function ReferralPage() {
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ fontWeight: '700', color: 'var(--primary)' }}>3.</span>
-              <span>Once the job is completed, GHS 15 is credited straight to your FixAm MoMo wallet!</span>
+              <span>Once the job is completed, GHS 15 is credited straight to your LexFix wallet!</span>
             </div>
           </div>
         </div>

@@ -27,12 +27,12 @@ export default function SignUpPage() {
   return (
     <div className="auth-page animate-fade-in">
       <div className="auth-logo">
-        <span className="auth-logo-text">FixAm</span>
+        <span className="auth-logo-text">LexFix</span>
         <span className="auth-logo-icon">⚡</span>
       </div>
 
       <h1 className="auth-title">Create Account</h1>
-      <p className="auth-subtitle">Sign up to get started</p>
+      <p className="auth-subtitle">Sign up to get started with LexFix</p>
 
       <form className="auth-form" onSubmit={handleSignUp}>
         <div className="input-group">

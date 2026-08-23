@@ -9,10 +9,10 @@ export function AppProvider({ children }) {
   const [user, setUser] = useState({
     name: 'Ama Mensah',
     phone: '+233 24 123 4567',
-    email: 'ama@fixam.com.gh',
+    email: 'ama@lexfix.app',
     location: 'East Legon, Accra',
     points: 45,
-    referralCode: 'AMA-FIX-GH',
+    referralCode: 'AMA-LEX-24',
   });
 
   const [role, setRole] = useState('customer'); // 'customer' or 'handyman'
@@ -114,7 +114,7 @@ export function AppProvider({ children }) {
     ]
   });
 
-  // FixAm Care Subscriptions
+  // LexFix Care Subscriptions
   const [subscriptions, setSubscriptions] = useState([
     {
       id: 'sub-ac',
